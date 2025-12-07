@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ticket Summary Report</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <header class="header">
+        <h1>Ticket Summary Report</h1>
+        <p class="subtitle">
+            Upload your IRCTC Excel report to see profit by quota and client type,
+            and download a short PDF summary for the day.
+        </p>
+    </header>
+
+    <section class="upload-section">
+        <input type="file" id="excelFile" accept=".xlsx, .xls" />
+        <label for="excelFile" class="file-label">Choose Excel File</label>
+        <span id="fileName" class="file-name">No file selected</span>
+
+        <button id="downloadPdfBtn" class="btn btn--primary btn--disabled" disabled>
+            Download PDF Summary
+        </button>
+    </section>
+
+    <div id="summary"></div>
+    <div id="tables"></div>
+</div>
+
+<!-- XLSX for reading Excel -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+<!-- jsPDF for PDF export -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
